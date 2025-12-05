@@ -1,0 +1,83 @@
+.timeline-container {
+    max-width: 700px;
+    margin: auto;
+    padding: 20px;
+    font-family: sans-serif;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+.timeline {
+    display: grid;
+    gap: 25px;
+    position: relative;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 15px;
+    position: relative;
+}
+
+.marker {
+    width: 14px;
+    height: 14px;
+    background: #4f46e5;
+    border-radius: 50%;
+    margin-top: 5px;
+    position: relative;
+}
+
+
+.marker::after {
+    content: "";
+    width: 2px;
+    height: 50px;
+    background: #ddd;
+    position: absolute;
+    top: 14px;
+    left: 6px;
+}
+
+.timeline-item:last-child .marker::after {
+    display: none;
+}
+
+.content {
+    flex: 1;
+    padding-bottom: 5px;
+}
+
+.title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.date {
+    color: #666;
+    font-size: 14px;
+}
+
+.btn {
+    padding: 5px 10px;
+    background: white;
+    border: 1px solid #888;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #f3f3f3;
+}
+
+.description {
+    margin-top: 10px;
+    background: #f8f8ff;
+    padding: 10px;
+    border-radius: 5px;
+}
